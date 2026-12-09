@@ -68,7 +68,7 @@ function initNavbar() {
   const currentPage = window.location.pathname.split('/').pop() || 'index.html';
   document.querySelectorAll('.nav-link').forEach(link => {
     const href = link.getAttribute('href');
-    if (href === currentPage || (currentPage === '' && href === 'index.html')) {
+    if (href === currentPage || (currentPage === 'index.html' && href === '/')) {
       link.classList.add('active');
     }
   });
